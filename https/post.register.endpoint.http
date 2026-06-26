@@ -1,0 +1,8 @@
+POST https://todos-zob9.onrender.com/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "**********",
+  "email": "******",
+  "password": "***********"
+}
